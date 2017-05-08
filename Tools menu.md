@@ -1,5 +1,7 @@
 # <a name="top"></a>Tools menu
 
+[Rating charts](#rating-charts)
+
 [Show auxiliary books](#show-auxiliary-books)
 
 [Close auxiliary books](#close-auxiliary-books)
@@ -16,6 +18,30 @@
 
 [Delete current book](#delete-current-book)
 
+# Rating charts
+[top](#top)
+
+
+Compiles rating histories and draws candlestick charts using a bulk PGN
+containing a player's games.
+The games in the PGN are supposed to be ordered by date, particulary the 
+most recent game should come first.
+							
+
+<b>PGN file</b> lets you select the absolute path of the bulk PGN.
+							
+
+<b>Create charts</b> lets you create the charts. This operation may take time
+if the PGN file is large. You can abort this operation.
+							
+
+<b>Rating category combo</b> is created based on the rating categories ( which can be
+variants or time controls ) and is sorted according to the number of games in each category.
+							
+
+<b>Number of playing days combo</b> lets you select how many of the latest playing days is
+presented in the chart. Setting it to ALL will include all playing days.
+							
 # Show auxiliary books
 [top](#top)
 
