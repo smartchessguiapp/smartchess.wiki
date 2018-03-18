@@ -1,5 +1,7 @@
 # <a name="top"></a>Tools menu
 
+[Sync lichess book](#sync-lichess-book)
+
 [Rating charts](#rating-charts)
 
 [Show auxiliary books](#show-auxiliary-books)
@@ -18,6 +20,14 @@
 
 [Delete current book](#delete-current-book)
 
+# Sync lichess book
+[top](#top)
+
+
+If you have synchronized a lichess PGN, then you can use this tool to create a white and a black book from it.
+The games will be filtered using the Filter PGN settings.
+The generated books will be called [handle]_white and [handle]_black, where handle is the lichess handle set in Profile.
+							
 # Rating charts
 [top](#top)
 
